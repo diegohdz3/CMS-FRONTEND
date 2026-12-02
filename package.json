@@ -1,0 +1,13 @@
+{
+  "name": "cms-studio-frontend",
+  "version": "1.0.0",
+  "description": "Frontend de Diego · CMS Studio — Consola web modular con Vista Previa en Vivo, Simulador de Resoluciones, Inspector de 4 pestañas y Telemetría en tiempo real",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
